@@ -1,0 +1,24 @@
+# Environment
+.env
+env/
+
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Django
+db.sqlite3
+staticfiles/
+
+# Docker
+postgres_data/
+
+# Frontend
+node_modules/
+
+# IDE
+.vscode/
+.idea/
